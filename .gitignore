@@ -1,0 +1,11 @@
+# SQLite database: built with schema.sql and import_data.sql
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+
+# Video (published separately)
+*.mp4
