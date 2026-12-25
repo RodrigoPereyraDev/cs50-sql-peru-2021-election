@@ -2,8 +2,6 @@
 
 By Rodrigo Pereyra
 
-Video overview: https://youtu.be/SqKUf4CtwyU
-
 ## Scope
 
 ### What is the purpose of the database?
